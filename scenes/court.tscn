@@ -5,11 +5,14 @@
 [ext_resource type="PackedScene" uid="uid://dhabs3fxf4gxp" path="res://scenes/ball.tscn" id="3_i1kge"]
 [ext_resource type="PackedScene" uid="uid://dkprj58eacpju" path="res://scenes/p1_paddle.tscn" id="4_ogvvj"]
 [ext_resource type="PackedScene" uid="uid://yxoxuecbqn6v" path="res://scenes/p2_paddle.tscn" id="5_3ufgy"]
+[ext_resource type="PackedScene" uid="uid://dd5exla4u7bj2" path="res://scenes/goal.tscn" id="6_tqw82"]
 
-[node name="Court" type="Node2D" unique_id=1819290492 node_paths=PackedStringArray("ball", "ball_spawn")]
+[node name="Court" type="Node2D" unique_id=1819290492 node_paths=PackedStringArray("ball", "ball_spawn", "p1_goal", "p2_goal")]
 script = ExtResource("1_ogvvj")
 ball = NodePath("Ball")
 ball_spawn = NodePath("BallSpawn")
+p1_goal = NodePath("P1Goal")
+p2_goal = NodePath("P2Goal")
 
 [node name="TopWall" parent="." unique_id=1792324272 instance=ExtResource("1_g3shg")]
 
@@ -27,3 +30,8 @@ position = Vector2(64, 319)
 
 [node name="P2Paddle" parent="." unique_id=1886063518 instance=ExtResource("5_3ufgy")]
 position = Vector2(1088, 319)
+
+[node name="P1Goal" parent="." unique_id=1448369884 instance=ExtResource("6_tqw82")]
+
+[node name="P2Goal" parent="." unique_id=2116279778 instance=ExtResource("6_tqw82")]
+position = Vector2(1120, 0)

@@ -4,6 +4,8 @@
 size = Vector2(16, 80)
 
 [node name="Paddle" type="CharacterBody2D" unique_id=1824572365]
+collision_layer = 2
+collision_mask = 6
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=240332176]
 shape = SubResource("RectangleShape2D_wohep")
