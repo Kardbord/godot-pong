@@ -3,13 +3,11 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_685lo"]
 size = Vector2(16, 16)
 
-[node name="Ball" type="Node2D" unique_id=1871430234]
+[node name="Ball" type="CharacterBody2D" unique_id=1152726104]
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1299017911]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=150795773]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=150795773]
 shape = SubResource("RectangleShape2D_685lo")
 
-[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D" unique_id=987762403]
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=987762403]
 position = Vector2(-8.029541, 8.025992)
 polygon = PackedVector2Array(16.029541, -0.025992393, 16.029541, -16.025993, 0.029541016, -16.025993, 0.029541016, -0.025992393)

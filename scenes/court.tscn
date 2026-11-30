@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://cn5obh3nvtcu5" path="res://scenes/wall.tscn" id="1_g3shg"]
 [ext_resource type="PackedScene" uid="uid://balfc6uk0giis" path="res://scenes/paddle.tscn" id="2_i1kge"]
 [ext_resource type="PackedScene" uid="uid://dhabs3fxf4gxp" path="res://scenes/ball.tscn" id="3_i1kge"]
+[ext_resource type="Script" uid="uid://cov3onu6kv634" path="res://gd/ball.gd" id="4_ogvvj"]
 
 [node name="Court" type="Node2D" unique_id=1819290492]
 
@@ -19,3 +20,4 @@ position = Vector2(1088, 320)
 
 [node name="Ball" parent="." unique_id=1871430234 instance=ExtResource("3_i1kge")]
 position = Vector2(576, 320)
+script = ExtResource("4_ogvvj")
