@@ -5,8 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://balfc6uk0giis" path="res://scenes/paddle.tscn" id="2_i1kge"]
 [ext_resource type="PackedScene" uid="uid://dhabs3fxf4gxp" path="res://scenes/ball.tscn" id="3_i1kge"]
 
-[node name="Court" type="Node2D" unique_id=1819290492]
+[node name="Court" type="Node2D" unique_id=1819290492 node_paths=PackedStringArray("ball", "ball_spawn")]
 script = ExtResource("1_ogvvj")
+ball = NodePath("Ball")
+ball_spawn = NodePath("BallSpawn")
 
 [node name="TopWall" parent="." unique_id=1792324272 instance=ExtResource("1_g3shg")]
 
@@ -21,3 +23,6 @@ position = Vector2(1088, 320)
 
 [node name="Ball" parent="." unique_id=1871430234 instance=ExtResource("3_i1kge")]
 position = Vector2(576, 320)
+
+[node name="BallSpawn" type="Marker2D" parent="." unique_id=358106066]
+position = Vector2(576, 319)
