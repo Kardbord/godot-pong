@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dkprj58eacpju"]
+
+[ext_resource type="PackedScene" uid="uid://balfc6uk0giis" path="res://scenes/paddle.tscn" id="1_w2u7o"]
+[ext_resource type="Script" uid="uid://bjo16x5cpgxag" path="res://gd/p1_paddle.gd" id="2_aped1"]
+
+[node name="Paddle" unique_id=1824572365 instance=ExtResource("1_w2u7o")]
+script = ExtResource("2_aped1")
