@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ckb1f88ui4to1"]
+
+[node name="Menu" type="Control" unique_id=2138803935]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayBtn" type="Button" parent="." unique_id=1845428555]
+layout_mode = 0
+offset_left = 544.0
+offset_top = 256.0
+offset_right = 608.0
+offset_bottom = 281.0
+text = "Play"
+
+[node name="QuitBtn" type="Button" parent="." unique_id=921279128]
+layout_mode = 0
+offset_left = 544.0
+offset_top = 304.0
+offset_right = 608.0
+offset_bottom = 335.0
+text = "Quit"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1750193310]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 200.0
+offset_right = 664.0
+offset_bottom = 240.0
+bbcode_enabled = true
+text = "[b]Welcome to PONG[/b]"
+horizontal_alignment = 1
+vertical_alignment = 1

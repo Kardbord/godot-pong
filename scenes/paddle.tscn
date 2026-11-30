@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://balfc6uk0giis"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wohep"]
+size = Vector2(16, 80)
+
+[node name="Paddle" type="Node2D" unique_id=1343138063]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1317241746]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=240332176]
+shape = SubResource("RectangleShape2D_wohep")
+
+[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D" unique_id=127291095]
+position = Vector2(-8.295441, -0.3884735)
+polygon = PackedVector2Array(0.29544067, 0.3884735, 0.29544067, -39.611526, 8.295441, -39.611526, 16.29544, -39.611526, 16.29544, 40.388474, 8.295441, 40.388474, 0.29544067, 40.388474)
