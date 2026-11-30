@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://dhabs3fxf4gxp"]
 
+[ext_resource type="Script" uid="uid://cov3onu6kv634" path="res://gd/ball.gd" id="1_7s4qf"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_685lo"]
 size = Vector2(16, 16)
 
 [node name="Ball" type="CharacterBody2D" unique_id=1152726104]
+script = ExtResource("1_7s4qf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=150795773]
 shape = SubResource("RectangleShape2D_685lo")

@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://ckb1f88ui4to1"]
 
+[ext_resource type="Script" uid="uid://m235otvh4mk6" path="res://gd/play_btn.gd" id="1_vjb58"]
+[ext_resource type="Script" uid="uid://cwjcoe4oyyyt0" path="res://gd/quit_btn.gd" id="2_con2f"]
+
 [node name="Menu" type="Control" unique_id=2138803935]
 layout_mode = 3
 anchors_preset = 15
@@ -15,6 +18,7 @@ offset_top = 256.0
 offset_right = 608.0
 offset_bottom = 281.0
 text = "Play"
+script = ExtResource("1_vjb58")
 
 [node name="QuitBtn" type="Button" parent="." unique_id=921279128]
 layout_mode = 0
@@ -23,6 +27,7 @@ offset_top = 304.0
 offset_right = 608.0
 offset_bottom = 335.0
 text = "Quit"
+script = ExtResource("2_con2f")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1750193310]
 layout_mode = 0
