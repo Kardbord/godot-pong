@@ -1,5 +1,13 @@
 [gd_scene format=3 uid="uid://dv1uuf8ekm2l5"]
 
 [ext_resource type="PackedScene" uid="uid://ckb1f88ui4to1" path="res://scenes/menu.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://m235otvh4mk6" path="res://gd/play_btn.gd" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://cwjcoe4oyyyt0" path="res://gd/quit_btn.gd" id="3_h2yge"]
 
 [node name="Menu" unique_id=2138803935 instance=ExtResource("1_ig7tw")]
+
+[node name="PlayBtn" parent="." index="0" unique_id=1845428555]
+script = ExtResource("2_0xm2m")
+
+[node name="QuitBtn" parent="." index="1" unique_id=921279128]
+script = ExtResource("3_h2yge")
